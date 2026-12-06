@@ -6,7 +6,7 @@
   name: "Alex Rivera",
   title: "Alex Rivera - CV",
   footer: context { [#emph[Alex Rivera -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated on Nov 29, 2026] ],
+  top-note: [ #emph[Last updated on Dec 6, 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 29,
+    month: 12,
+    day: 6,
   ),
 )
 
@@ -214,7 +214,7 @@ Mobile engineer with 7 years building cross-platform apps in React Native and Ex
   [
   ],
   main-column-second-row: [
-    #summary[String left pad, used here only to demo the npm download counter (132.2M+ downloads)]
+    #summary[String left pad, used here only to demo the npm download counter (132.1M+ downloads)]
 
     - Replace this with your own package
 
